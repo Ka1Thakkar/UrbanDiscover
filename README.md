@@ -12,7 +12,7 @@ A map for planning a trip. It starts from where you are, or a place you search f
 
 ## Built with
 
-Next.js 14, React 18, TypeScript, Tailwind CSS, Leaflet, the [HERE](https://www.here.com/developer) geocoding, autosuggest and discover APIs, and [Mappls](https://about.mappls.com/api/).
+Next.js 15, React 18, TypeScript, Tailwind CSS, Leaflet, the [HERE](https://www.here.com/developer) geocoding, autosuggest and discover APIs, and [Mappls](https://about.mappls.com/api/).
 
 ## Run it locally
 
@@ -20,10 +20,17 @@ Next.js 14, React 18, TypeScript, Tailwind CSS, Leaflet, the [HERE](https://www.
 git clone https://github.com/Ka1Thakkar/UrbanDiscover.git
 cd UrbanDiscover
 npm install
-npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000) and allow location access.
+Create `.env.local`:
+
+```bash
+LOCATION_API=   # HERE key for search and places
+MAP_API=        # HERE key for map tiles
+MAPPLS_API=     # Mappls key
+```
+
+The browser uses these keys directly, so restrict each one to your own domain. Then run `npm run dev`, open [localhost:3000](http://localhost:3000) and allow location access.
 
 ## Where things are
 
