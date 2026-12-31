@@ -136,23 +136,6 @@ interface ModalProps {
 }
 
 const Modal = ({markerData, state, stateFunction, mode} : ModalProps) => {
-    // const getMessage = async (marker : any) => {
-    //     if (marker.title !== undefined) {const res = await fetch('/api/claude-ai', {
-    //         method : 'POST',
-    //         headers :{
-    //             'ContentType' : 'application/json'
-    //         },
-    //         body : JSON.stringify({
-    //             someData : true,
-    //             topic : marker.title
-    //         })
-    //     })}
-    // }
-
-    // useEffect(() => {
-    //     getMessage(markerData)
-    // })
-
     return (
         <motion.div
             initial={{opacity:0}}
